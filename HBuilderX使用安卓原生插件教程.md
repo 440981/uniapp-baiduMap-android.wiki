@@ -99,13 +99,13 @@
 ##### 4:在baidu-plus下创建android文件夹
 ##### 5:把插件aar包放到android文件夹下,如果有jar包需要在android下创建libs文件夹存放
 ##### 最终格式如下
-![](http://192.168.14.163:4999/server/index.php?s=/api/attachment/visitFile/sign/df3113a49fc5d0dc2cbb31d427c8ef5e)
+![](https://github.com/440981/uniapp-baiduMap-android/blob/main/img/6172551dbbd99.png)
 ##### 6:点击manifest.json文件添加插件
-![](http://192.168.14.163:4999/server/index.php?s=/api/attachment/visitFile/sign/4b2c3d7a066cd6b53e36e49529425d72)
+![](https://github.com/440981/uniapp-baiduMap-android/blob/main/img/617255aae5520.png)
 ### **重点!重点!重点! 必须使用自定义基座打包原生插件才能生效**
 ##### 点击HBuilderX上部的运行-手机或模拟器-制作自定义调试基座
 ##### 没有特殊需求 证书没有特殊要求
-![](http://192.168.14.163:4999/server/index.php?s=/api/attachment/visitFile/sign/a7744b22b96670b4e3e8b903b0838cfa)
+![](https://github.com/440981/uniapp-baiduMap-android/blob/main/img/617257261e0ef.png)
 ##### 打包成功后 点击HBuilderX上部的运行-手机或模拟器-运行基座选择 选择自定义调试基座
-![](http://192.168.14.163:4999/server/index.php?s=/api/attachment/visitFile/sign/9a30272e920c11cf32a23f466dca9ca8)
+![](https://github.com/440981/uniapp-baiduMap-android/blob/main/img/617257df093bf.png)
 ##### 然后就可以运行到模拟器或者真机了 **只要nativeplugins文件夹下的文件没有改动都可以直接运行项目,但是如果有改动必须重新进行自定义基座打包,否则不会生效**
